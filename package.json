@@ -1,5 +1,5 @@
 {
-  "name": "smartlead-mcp-server",
+  "name": "@iflow-mcp/smartlead-mcp-server",
   "version": "1.2.1",
   "description": "MCP server for Smartlead campaign management integration. Features include creating campaigns, updating campaign settings, and managing campaign sequences.",
   "author": "Jonathan Politzki",
@@ -40,7 +40,7 @@
   "devDependencies": {
     "@jest/globals": "^29.7.0",
     "@types/jest": "^29.5.14",
-    "@types/node": "^20.10.5",
+    "@types/node": "^20.19.25",
     "@types/uuid": "^10.0.0",
     "@typescript-eslint/eslint-plugin": "^7.0.0",
     "@typescript-eslint/parser": "^7.0.0",

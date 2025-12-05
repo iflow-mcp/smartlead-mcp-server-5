@@ -2,7 +2,11 @@ import { Tool } from '@modelcontextprotocol/sdk/types.js';
 
 // Extended Tool type with category information
 export interface CategoryTool extends Tool {
+  name: string;
+  description: string;
+  inputSchema: any;
   category: string;
+  requiresServerValidation?: boolean;
 }
 
 // Categories enum
